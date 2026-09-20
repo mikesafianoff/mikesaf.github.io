@@ -3,7 +3,7 @@
 ======================================== */
 
 const SLIDES_EMBED =
-  "https://docs.google.com/presentation/d/17XXa0-IBXnov5hnLZK8UmIBrW--vIQbkb4iYLnRr3h8/embed?start=false&loop=false";
+  "https://docs.google.com/presentation/d/117fChpAM8r3ZUlIHzPy0_ZXCgSZLroQ_l-9uX0BwRqM/embed?start=false&loop=false&delayms=3000&slide=id.g39cd07aa151_2_0";
 const DEFAULT_THUMB = "assets/2016_reel.png";
 const EASE = "ease-out";
 const MOVE_T = () => (getComputedStyle(document.documentElement).getPropertyValue("--move-t") || "300ms").trim();
